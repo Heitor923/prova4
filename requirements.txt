@@ -1,0 +1,3 @@
+# Desenvolvido por: Heitor Costa Silva
+flask
+flask-jwt-extended
